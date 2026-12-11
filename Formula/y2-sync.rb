@@ -2,8 +2,7 @@ class Y2Sync < Formula
   desc "Mac app to browse, add and tidy music on an Innioasis Y2 running Reborn"
   homepage "https://diego-llanes.github.io/y2-sync/"
   url "https://github.com/Diego-Llanes/y2-sync/archive/refs/tags/v0.2.0.tar.gz"
-  # PLACEHOLDER sha256: scripts/release.sh in y2-sync fills in the real one at release time.
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "6537b586aae69b177b4e63fc17afe2ed485e29c1f414cb1cc63b328837dce372"
   license "MIT"
 
   depends_on "pkgconf" => :build
